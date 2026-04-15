@@ -1,4 +1,4 @@
 .env
 __pycache__/
 *.pyc
-logs/trading_bot.logS
+logs/trading_bot.log
